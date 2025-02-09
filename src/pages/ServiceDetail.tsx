@@ -250,8 +250,9 @@ export default function ServiceDetail() {
         </div> */}
       </div>
 
+      {/* Back Button */}
       <button
-        className="p-1 rounded-full text-black aspect-square bg-transparent duration-300 hover:bg-white hover:text-secondary text-4xl absolute top-4 left-4 z-50 cursor-pointer border-2 border-black"
+        className="p-1 rounded-full text-black aspect-square bg-transparent duration-300 hover:bg-white hover:text-secondary text-4xl fixed top-4 left-4 z-50 cursor-pointer border-2 border-black"
         onClick={() => navigate(-1)}
       >
         <IoIosArrowRoundBack />

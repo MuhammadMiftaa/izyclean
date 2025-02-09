@@ -3,7 +3,6 @@ import { GiVacuumCleaner } from "react-icons/gi";
 import { HiBuildingOffice2 } from "react-icons/hi2";
 import { IoIosMenu, IoLogoWhatsapp, IoMdClose } from "react-icons/io";
 import { PiBroomDuotone } from "react-icons/pi";
-import { useNavigate } from "react-router-dom";
 import RotatingText from "../components/ui/RotatingText";
 import { NewsType } from "../helper/NewsType";
 import { IoNewspaperSharp, IoShieldCheckmark } from "react-icons/io5";
@@ -16,7 +15,6 @@ import { menu, services } from "../helper/Variable";
 import { Link } from "react-router-dom";
 
 function Dashboard() {
-  const navigate = useNavigate();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -186,22 +184,22 @@ function Dashboard() {
             </h2>
 
             <div className="flex font-urbanist gap-3 md:text-xl mt-6 font-semibold">
-              <button
-                onClick={() => navigate("#services")}
+              <a
+                href="#services"
                 className="py-2 px-5 rounded-full bg-secondary text-white flex items-center gap-2 md:gap-4"
                 type="button"
               >
                 Lihat Layanan
                 <GiVacuumCleaner className="text-white" />
-              </button>
-              <button
-                onClick={() => navigate("https://wa.me/6281199119191")}
+              </a>
+              <a
+                href="https://wa.me/6281199119191"
                 className="py-2 px-5 rounded-full  bg-gradient-to-br from-green-300 via-green-100 to-white text-black flex items-center gap-2 md:gap-4"
                 type="button"
               >
                 Hubungi Kami
                 <IoLogoWhatsapp className="text-green-500" />
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -495,24 +493,22 @@ function Dashboard() {
               <h1 className="text-4xl font-light hidden sm:block">
                 Hubungi Gratis via WhatsApp
               </h1>
-              <button
-                onClick={() => navigate("https://wa.me/6281199119191")}
+              <a
+                href="https://wa.me/6281199119191"
                 className="text-xl mt-2 py-2 px-5 rounded-full shadow-md shadow-black bg-gradient-to-br from-green-300 via-green-100 to-white text-black flex items-center gap-2 md:gap-4"
                 type="button"
               >
                 <IoLogoWhatsapp className="text-green-500" />
                 <span className="">+62-811-9911-9191</span>
-              </button>
+              </a>
             </div>
             <div className="flex flex-col font-urbanist items-center text-black">
               <h2 className="text-4xl font-light hidden sm:block">
                 Kunjungi Sosial Media Izy Clean
               </h2>
               <div className="flex items-center gap-4">
-                <button
-                  onClick={() =>
-                    navigate("https://www.instagram.com/izycleansurabaya")
-                  }
+                <a
+                  href="https://www.instagram.com/izycleansurabaya"
                   className="text-lg mt-2 py-2 px-5 rounded-full shadow-md shadow-black bg-gradient-to-br from-purple-400 via-orange-200 to-white text-black flex items-center gap-2 md:gap-4"
                   type="button"
                 >
@@ -558,11 +554,9 @@ function Dashboard() {
                     />
                   </svg>
                   <span className="hidden sm:block">@izycleansurabaya</span>
-                </button>
-                <button
-                  onClick={() =>
-                    navigate("https://tiktok.com/@izycleansurabaya")
-                  }
+                </a>
+                <a
+                  href="https://tiktok.com/@izycleansurabaya"
                   className="text-lg mt-2 py-2 px-5 rounded-full shadow-md shadow-black bg-gradient-to-br from-cyan-400 via-white to-purple-300 text-black flex items-center gap-2 md:gap-4"
                   type="button"
                 >
@@ -587,11 +581,9 @@ function Dashboard() {
                     <path d="M1373.8 1481.36v-759.1a886.11 886.11 0 0 0 518.58 166.12v-288.9a517.87 517.87 0 0 1-283.12-166.12 517.16 517.16 0 0 1-227.52-339.47h-273V1589a313.46 313.46 0 0 1-567 171.17 313.46 313.46 0 0 1 144.46-590.83 321.35 321.35 0 0 1 92.45 14.45V894.88A684.71 684.71 0 0 0 293.29 2050.5a679.65 679.65 0 0 0 393.64 116.29c378.78 0 686.07-306.65 686.87-685.43z" />
                   </svg>
                   <span className="hidden sm:block">@izycleansurabaya</span>
-                </button>
-                <button
-                  onClick={() =>
-                    navigate("https://www.youtube.com/@izycleansurabaya")
-                  }
+                </a>
+                <a
+                  href="https://www.youtube.com/@izycleansurabaya"
                   className="text-lg mt-2 py-2 px-5 rounded-full shadow-md shadow-black bg-gradient-to-br from-red-300 via-white to-white text-black flex items-center gap-2 md:gap-4"
                   type="button"
                 >
@@ -615,7 +607,7 @@ function Dashboard() {
                     />
                   </svg>
                   <span className="hidden sm:block">@izycleansurabaya</span>
-                </button>
+                </a>
               </div>
             </div>
           </div>
