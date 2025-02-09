@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #32421b;
+  --secondary: #66BB6A;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@font-face {
+  font-family: "Urbanist";
+  src: url("/fonts/Urbanist/Urbanist-VariableFont_wght.ttf")
+    format("truetype-variations");
+}
+@font-face {
+  font-family: "Sundylle";
+  src: url("/fonts/Sundylle/Sundylle-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
