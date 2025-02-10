@@ -193,7 +193,7 @@ function Dashboard() {
                 <GiVacuumCleaner className="text-white" />
               </a>
               <a
-                href="https://wa.me/6281199119191"
+                href="https://wa.me/6282298015357"
                 className="py-2 px-5 rounded-full  bg-gradient-to-br from-green-300 via-green-100 to-white text-black flex items-center gap-2 md:gap-4"
                 type="button"
               >
@@ -494,7 +494,7 @@ function Dashboard() {
                 Hubungi Gratis via WhatsApp
               </h1>
               <a
-                href="https://wa.me/6281199119191"
+                href="https://wa.me/6282298015357"
                 className="text-xl mt-2 py-2 px-5 rounded-full shadow-md shadow-black bg-gradient-to-br from-green-300 via-green-100 to-white text-black flex items-center gap-2 md:gap-4"
                 type="button"
               >
