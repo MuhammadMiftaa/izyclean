@@ -1,89 +1,89 @@
 import { ServiceType } from "../helper/ServiceType";
-import { Datepicker } from "flowbite-react";
-import React, { useEffect, useState } from "react";
+// import { Datepicker } from "flowbite-react";
+import { useEffect, useState } from "react";
 import { GoCheckCircle } from "react-icons/go";
 // import { IoIosMenu, IoMdClose } from "react-icons/io";
 import { IoInformationCircle } from "react-icons/io5";
 import { useParams } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import { services } from "../helper/Variable";
-import { FaArrowLeft } from "react-icons/fa";
+// import { FaArrowLeft } from "react-icons/fa";
 import { IoIosArrowRoundBack } from "react-icons/io";
 
 export default function ServiceDetail() {
   const navigate = useNavigate();
   const { serviceSlug } = useParams();
   //   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [loading, setLoading] = useState(false);
+//   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
   const [service] = useState<ServiceType | undefined>(() => {
     return services.find(
       (service) => service.name.toLowerCase().replace(/ /g, "-") === serviceSlug
     );
   });
-  const [formData, setFormData] = useState({
-    service_id: service?.id ?? 0,
-    name: "",
-    phone: "",
-    date: "",
-    city: "",
-    address: "",
-  });
+//   const [formData, setFormData] = useState({
+//     service_id: service?.id ?? 0,
+//     name: "",
+//     phone: "",
+//     date: "",
+//     city: "",
+//     address: "",
+//   });
 
-  const handleChange = (
-    e: React.ChangeEvent<
-      HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
-    >
-  ) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
+//   const handleChange = (
+//     e: React.ChangeEvent<
+//       HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+//     >
+//   ) => {
+//     setFormData({ ...formData, [e.target.name]: e.target.value });
+//   };
 
-  // Handle perubahan tanggal khusus untuk Datepicker
-  const handleDateChange = (date: Date | null) => {
-    if (date) {
-      const formattedDate = date.toLocaleDateString("en-GB", {
-        day: "2-digit",
-        month: "long",
-        year: "numeric",
-      });
-      setFormData({ ...formData, date: formattedDate });
-    }
-  };
+//   // Handle perubahan tanggal khusus untuk Datepicker
+//   const handleDateChange = (date: Date | null) => {
+//     if (date) {
+//       const formattedDate = date.toLocaleDateString("en-GB", {
+//         day: "2-digit",
+//         month: "long",
+//         year: "numeric",
+//       });
+//       setFormData({ ...formData, date: formattedDate });
+//     }
+//   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setLoading(true);
-    setMessage("");
+//   const handleSubmit = async (e: FormEvent) => {
+//     e.preventDefault();
+//     setLoading(true);
+//     setMessage("");
 
-    try {
-      if (formData.date === "") {
-        setMessage("Tanggal kunjungan tidak boleh hari ini.");
-        return;
-      }
-      const response = await fetch("http://127.0.0.1:8000/api/create-order", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        credentials: "include",
-        body: JSON.stringify(formData),
-      });
+//     try {
+//       if (formData.date === "") {
+//         setMessage("Tanggal kunjungan tidak boleh hari ini.");
+//         return;
+//       }
+//       const response = await fetch("http://127.0.0.1:8000/api/create-order", {
+//         method: "POST",
+//         headers: {
+//           "Content-Type": "application/json",
+//         },
+//         credentials: "include",
+//         body: JSON.stringify(formData),
+//       });
 
-      const result = await response.json();
-      if (response.ok) {
-        setMessage("Pesanan berhasil dibuat!");
-        navigate("/");
-      } else {
-        setMessage(
-          result.message || "Terjadi kesalahan saat mengirim pesanan."
-        );
-      }
-    } catch (error) {
-      setMessage("Gagal menghubungi server. | " + error);
-    } finally {
-      setLoading(false);
-    }
-  };
+//       const result = await response.json();
+//       if (response.ok) {
+//         setMessage("Pesanan berhasil dibuat!");
+//         navigate("/");
+//       } else {
+//         setMessage(
+//           result.message || "Terjadi kesalahan saat mengirim pesanan."
+//         );
+//       }
+//     } catch (error) {
+//       setMessage("Gagal menghubungi server. | " + error);
+//     } finally {
+//       setLoading(false);
+//     }
+//   };
 
   useEffect(() => {
     if (message) {

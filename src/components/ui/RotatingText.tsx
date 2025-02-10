@@ -1,3 +1,12 @@
+/* eslint-disable @typescript-eslint/no-namespace */
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+declare namespace Intl {
+  class Segmenter {
+    constructor(locale: string, options: { granularity: "grapheme" });
+    segment(input: string): { segment: string }[];
+  }
+}
 import React, {
   forwardRef,
   useCallback,
@@ -70,11 +79,11 @@ const RotatingText = forwardRef<RotatingTextRef, RotatingTextProps>(
     const [currentTextIndex, setCurrentTextIndex] = useState<number>(0);
 
     const splitIntoCharacters = (text: string): string[] => {
-      if (typeof Intl !== "undefined" && Intl.Segmenter) {
+      if (typeof Intl !== "undefined" && (Intl as any).Segmenter) {
         const segmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
         return Array.from(
           segmenter.segment(text),
-          (segment) => segment.segment
+          (segment: any) => segment.segment
         );
       }
       return Array.from(text);
