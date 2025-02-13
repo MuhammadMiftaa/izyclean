@@ -1,11 +1,9 @@
 import { useEffect, useState } from "react";
 import { NewsType } from "../helper/NewsType";
 import { timeAgo } from "../helper/Function";
-import { IoIosArrowRoundBack } from "react-icons/io";
-import { useNavigate } from "react-router-dom";
+import BackButton from "../components/ui/BackButton";
 
 export default function News() {
-  const navigate = useNavigate();
 
   const [news, setNews] = useState<NewsType[]>([]);
   useEffect(() => {
@@ -32,7 +30,7 @@ export default function News() {
         <h1 className="text-3xl 2xl:text-4xl text-black">
           Artikel & Berita Terkini
         </h1>
-        <a href="" className="py-1 px-2 rounded-md border-black border shadow-[3px_3px_0px_rgb(0,0,0)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px]">Unggah Artikel</a>
+        <a href="/artikel/unggah-artikel" className="py-1 px-2 rounded-md border-black border shadow-[3px_3px_0px_rgb(0,0,0)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px]">Unggah Artikel</a>
       </div>
       <hr />
       <div className="flex flex-col w-full mt-10 gap-5 md:gap-8">
@@ -62,12 +60,7 @@ export default function News() {
       </div>
 
       {/* Back Button */}
-      <button
-        className="p-1 rounded-full aspect-square bg-transparent duration-300 bg-white md:bg-transparent hover:bg-white hover:text-black text-4xl 2xl:text-5xl fixed top-4 left-4 z-50 cursor-pointer border md:border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px] hover:border-black"
-        onClick={() => navigate(-1)}
-      >
-        <IoIosArrowRoundBack />
-      </button>
+      <BackButton />
     </div>
   );
 }

@@ -1,11 +1,10 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import { NewsType } from "../helper/NewsType";
 import { formatUploadDate } from "../helper/Function";
-import { IoIosArrowRoundBack } from "react-icons/io";
+import BackButton from "../components/ui/BackButton";
 
 export default function NewsDetail() {
-  const navigate = useNavigate();
   const { newsSlug } = useParams();
   const [news, setNews] = useState<NewsType | null>(null);
   const [formattedDate, setFormattedDate] = useState<string>("");
@@ -55,12 +54,7 @@ export default function NewsDetail() {
       <p className="text-black text-lg 2xl:text-2xl mt-5">{news.content}</p>
 
       {/* Back Button */}
-      <button
-        className="p-1 rounded-full aspect-square bg-transparent duration-300 bg-white md:bg-transparent hover:bg-white hover:text-black text-4xl 2xl:text-5xl fixed top-4 left-4 z-50 cursor-pointer border md:border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px] hover:border-black"
-        onClick={() => navigate(-1)}
-      >
-        <IoIosArrowRoundBack />
-      </button>
+      <BackButton />
     </div>
   );
 }

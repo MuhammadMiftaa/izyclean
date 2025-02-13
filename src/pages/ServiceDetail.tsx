@@ -5,14 +5,12 @@ import { GoCheckCircle } from "react-icons/go";
 // import { IoIosMenu, IoMdClose } from "react-icons/io";
 import { IoInformationCircle } from "react-icons/io5";
 import { useParams } from "react-router-dom";
-import { useNavigate } from "react-router-dom";
 import { services } from "../helper/Variable";
 // import { FaArrowLeft } from "react-icons/fa";
-import { IoIosArrowRoundBack } from "react-icons/io";
 import { FaWhatsapp } from "react-icons/fa";
+import BackButton from "../components/ui/BackButton";
 
 export default function ServiceDetail() {
-  const navigate = useNavigate();
   const { serviceSlug } = useParams();
   //   const [isMenuOpen, setIsMenuOpen] = useState(false);
   //   const [loading, setLoading] = useState(false);
@@ -256,12 +254,7 @@ export default function ServiceDetail() {
       </div>
 
       {/* Back Button */}
-      <button
-        className="p-1 rounded-full aspect-square bg-transparent duration-300 bg-white md:bg-transparent hover:bg-white hover:text-black text-4xl 2xl:text-5xl fixed top-4 left-4 z-50 cursor-pointer border md:border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px] hover:border-black"
-        onClick={() => navigate(-1)}
-      >
-        <IoIosArrowRoundBack />
-      </button>
+      <BackButton />
 
       {/* Whatsapp Button */}
       <a

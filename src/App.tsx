@@ -3,6 +3,7 @@ import Dashboard from "./pages/Dashboard";
 import ServiceDetail from "./pages/ServiceDetail";
 import NewsDetail from "./pages/NewsDetail";
 import News from "./pages/News";
+import AddNews from "./pages/AddNews";
 
 function App() {
   return (

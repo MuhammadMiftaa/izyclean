@@ -344,7 +344,7 @@ function Dashboard() {
                     .toLowerCase()
                     .replace(/ /g, "-")}`}
                   type="button"
-                  className="rounded-xl text-base md:text-lg 2xl:text-2xl mt-auto text-black bg-white focus:ring-0 focus:ring-transparent focus:outline-none  shadow-[5px_5px_0px_rgba(0,0,0,1)] active:shadow-none border border-black active:translate-x-[5px] active:translate-y-[5px] hover:font-bold  duration-300 font-medium px-5 py-2.5 text-center me-2 mb-2"
+                  className="rounded-xl text-base md:text-lg 2xl:text-2xl mt-auto text-black bg-white focus:ring-0 focus:ring-transparent focus:outline-none  shadow-[5px_5px_0px_rgba(0,0,0,1)] active:shadow-none border border-black active:translate-x-[5px] active:translate-y-[5px] hover:font-bold font-medium px-5 py-2.5 text-center me-2 mb-2"
                 >
                   Lihat Selengkapnya
                 </a>
