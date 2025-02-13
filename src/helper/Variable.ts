@@ -14,7 +14,7 @@ export const menu: { label: string; path: string }[] = [
   { label: "Beranda", path: "/#hero" },
   { label: "Artikel", path: "/#news" },
   { label: "Layanan", path: "/#services" },
-  { label: "Tentang", path: "/#about" },
+  { label: "Tentang Kami", path: "/#about" },
   { label: "Lokasi", path: "/#location" },
   { label: "Kontak", path: "/#contact" },
 ];

@@ -8,6 +8,7 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        primary: "var(--primary)",
         secondary: "var(--secondary)",
         "white-transparent": "rgba(255, 255, 255, 0.7)",
         "black-transparent": "rgba(0, 0, 0, 0.7)",

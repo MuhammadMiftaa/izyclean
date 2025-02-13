@@ -5,7 +5,8 @@
 :root {
   --background: #ffffff;
   --foreground: #32421b;
-  --secondary: #66BB6A;
+  --primary: #32421b;
+  --secondary: #74a633;
 }
 
 /* @media (prefers-color-scheme: dark) {
