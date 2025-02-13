@@ -453,7 +453,7 @@ function Dashboard() {
           </h1>
           <div className="h-0.5 w-24 bg-black my-4 md:my-10 ml-3" />
           <h2 className="text-lg md:text-3xl text-black">
-            Jl. Perak Timur No.68, Perak Tim., Kec. Pabean Cantikan, Surabaya,
+            Jl. Perak Timur No.68A, Perak Tim., Kec. Pabean Cantikan, Surabaya,
             Jawa Timur 60164, Indonesia
           </h2>
         </div>
