@@ -109,45 +109,49 @@ export default function ServiceDetail() {
         }}
       >
         {/* Service Detail */}
-        <div className="basis-4/6 p-6 2xl:p-8 font-urbanist relative border border-black shadow-[0px_0px_5px_rgba(0,0,0,0.3)] shadow-black rounded-xl bg-white/30 backdrop-blur-3xl z-10">
-          <div className="h-56 md:h-[28rem] 2xl:h-[38rem] shadow-lg rounded-xl border border-zinc-700 shadow-black overflow-hidden">
+        <div className="basis-4/6 p-6 2xl:p-8 font-urbanist relative bg-white/30 backdrop-blur-3xl z-10  text-black bg-white rounded-2xl shadow-md shadow-black border border-zinc-700">
+          <div className="h-56 md:h-[28rem] 2xl:h-[38rem] shadow rounded-xl border border-zinc-700 shadow-black overflow-hidden">
             <img
-              className="object-cover h-full"
+              className="object-cover h-full w-full"
               src={service.image}
               alt={service.name}
             />
           </div>
-          <div className=" border border-zinc-700 shadow-md shadow-black mt-5 2xl:mt-7 px-4 2xl:px-6 py-2 2xl:py-4 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
-            <h1 className="text-2xl 2xl:text-4xl mb-1 font-bold text-black">
-              {service.name}
-            </h1>
-            <h2 className="text-lg 2xl:text-2xl">{service.description}</h2>
-          </div>
-          {/* <div className="h-0.5 w-16 mb-2 bg-black" /> */}
-          <p className="text-lg 2xl:text-2xl border border-zinc-700 shadow-md shadow-black mt-5 2xl:mt-7 px-4 2xl:px-6 py-2 2xl:py-4 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
-            {service.detail}
-          </p>
-          <div className="border border-zinc-700 shadow-md shadow-black mt-5 2xl:mt-7 px-4 2xl:px-6 py-2 2xl:py-4 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
-            <h3 className="text-lg 2xl:text-2xl font-bold">Job Description:</h3>
-            <ul className="">
-              {service.tasks.map((job) => (
-                <li key={job.name}>
-                  <h4 className="text-lg 2xl:text-2xl font-semibold flex gap-2 items-center">
-                    <span>
-                      <GoCheckCircle />
-                    </span>
-                    {job.name}
-                  </h4>
-                  {job.details && (
-                    <ul className="ml-8 text-base 2xl:text-xl">
-                      {job.details.map((desc) => (
-                        <li key={desc}>– {desc}</li>
-                      ))}
-                    </ul>
-                  )}
-                </li>
-              ))}
-            </ul>
+          <div className="">
+            <div className="mt-5 2xl:mt-7">
+              <h1 className="text-2xl 2xl:text-4xl mb-1 font-bold text-black">
+                {service.name}
+              </h1>
+              <h2 className="text-lg 2xl:text-2xl">{service.description}</h2>
+            </div>
+            {/* <div className="h-0.5 w-16 mb-2 bg-black" /> */}
+            <p className="text-lg 2xl:text-2xl mt-2 2xl:mt-4">
+              {service.detail}
+            </p>
+            <div className="mt-2 2xl:mt-4 py-2 2xl:py-4">
+              <h3 className="text-lg 2xl:text-2xl font-bold">
+                Detail pembersihan:
+              </h3>
+              <ul className="">
+                {service.tasks.map((job) => (
+                  <li key={job.name}>
+                    <h4 className="text-lg 2xl:text-2xl font-semibold flex gap-2 items-center">
+                      <span>
+                        <GoCheckCircle />
+                      </span>
+                      {job.name}
+                    </h4>
+                    {job.details && (
+                      <ul className="ml-8 text-base 2xl:text-xl">
+                        {job.details.map((desc) => (
+                          <li key={desc}>– {desc}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
 
@@ -253,7 +257,7 @@ export default function ServiceDetail() {
 
       {/* Back Button */}
       <button
-        className="p-1 rounded-full md:text-zinc-400 aspect-square bg-transparent duration-300 bg-white md:bg-transparent hover:bg-white hover:text-black text-4xl 2xl:text-5xl fixed top-4 left-4 z-50 cursor-pointer border md:border-2 md:border-zinc-400 hover:border-black"
+        className="p-1 rounded-full aspect-square bg-transparent duration-300 bg-white md:bg-transparent hover:bg-white hover:text-black text-4xl 2xl:text-5xl fixed top-4 left-4 z-50 cursor-pointer border md:border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px] hover:border-black"
         onClick={() => navigate(-1)}
       >
         <IoIosArrowRoundBack />
