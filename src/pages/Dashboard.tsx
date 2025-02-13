@@ -110,10 +110,11 @@ function Dashboard() {
         {/* Mobile Navigation */}
         <nav
           aria-label="Mobile navigation"
-          className={`md:hidden fixed top-0 bottom-0 w-64 bg-gradient-to-br from-green-100 via-white to-green-100 duration-1000 ease-in-out-back ${
+          className={`md:hidden fixed top-0 bottom-0 w-64 bg-white duration-1000 ease-in-out-back ${
             isMenuOpen ? "right-0" : "-right-64"
           }`}
         >
+          <img className="h-10 absolute left-1/2 -translate-x-1/2 bottom-5" src="/web-logo.png" alt="izy clean logo" />
           <ul className="flex flex-col justify-center items-center text-foreground font-urbanist h-full">
             {menu.map((item, index) => (
               <li key={index} className="w-full text-center">
@@ -445,22 +446,22 @@ function Dashboard() {
 
       {/* Footer */}
       <footer id="contact" className="w-full mt-24 bg-primary">
-        <div className="flex flex-col px-6 md:px-14">
-          <div className="flex flex-col md:flex-row pt-6 md:py-16 justify-between">
+        <div className="flex flex-col px-6 py-7 md:py-0 md:px-14">
+          <div className="flex flex-col md:flex-row md:py-16 justify-between gap-3">
             <div className="flex flex-col font-urbanist -mt-2 pr-20">
               <div className="flex justify-start items-center mt-4">
                 <img className="h-12" src="/footer-logo.png" alt="" />
               </div>
 
-              <div className="flex items-center gap-2 text-primary mt-5 text-white text-base 2xl:text-lg">
-                <FaLocationDot />
+              <div className="flex flex-col md:flex-row items-start md:items-center gap-2 text-primary mt-5 text-white text-base 2xl:text-lg">
+                <FaLocationDot className="" />
                 <p>
                   Jl. Perak Timur No.68A, Perak Tim., Kec. Pabean Cantikan,
                   Surabaya, Jawa Timur, 60164, Indonesia
                 </p>
               </div>
               <button className="flex items-center gap-2 text-primary mt-3 text-white text-base 2xl:text-lg">
-                <IoLogoWhatsapp />
+                <IoLogoWhatsapp className="" />
                 <a
                   className="hover:underline"
                   href="https://wa.me/6282298015357"

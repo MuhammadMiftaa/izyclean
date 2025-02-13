@@ -15,6 +15,7 @@ export const menu: { label: string; path: string }[] = [
   { label: "Tentang Kami", path: "/#about" },
   { label: "Layanan", path: "/#services" },
   { label: "Berita", path: "/#news" },
+  { label: "Kontak Kami", path: "/#contact" },
 ];
 
 export const services: ServiceType[] = [
