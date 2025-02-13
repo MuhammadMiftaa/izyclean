@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { GiVacuumCleaner } from "react-icons/gi";
 import { HiBuildingOffice2 } from "react-icons/hi2";
-import { IoIosMenu, IoLogoWhatsapp, IoMdClose } from "react-icons/io";
+import { IoIosArrowRoundForward, IoIosMenu, IoLogoWhatsapp, IoMdClose } from "react-icons/io";
 import { PiBroomDuotone } from "react-icons/pi";
 import RotatingText from "../components/ui/RotatingText";
 import { NewsType } from "../helper/NewsType";
@@ -31,9 +31,7 @@ function Dashboard() {
     };
   }, []);
 
-  // Fetch to http://localhost:8000/api/news and http://localhost:8000/api/services
   const [news, setNews] = useState<NewsType[]>([]);
-
   useEffect(() => {
     fetch("http://localhost:8000/api/news")
       .then((res) => res.json())
@@ -214,19 +212,20 @@ function Dashboard() {
           <span className="font-black relative after:content-[''] after:absolute after:-bottom-1 after:2xl:bottom-0 after:h-6 after:md:h-7 after:-left-2 after:-right-6 after:-skew-x-12 after:bg-gradient-to-r after:from-secondary after:to-white after:-z-10">
             Izy Clean
           </span>{" "}
-          hadir sebagai solusi mudah untuk kebutuhan <b>kebersihan Anda</b>. Kami
-          menyediakan layanan kebersihan <b>profesional yang praktis</b> dan <b>terbaik </b>
+          hadir sebagai solusi mudah untuk kebutuhan <b>kebersihan Anda</b>.
+          Kami menyediakan layanan kebersihan <b>profesional yang praktis</b>{" "}
+          dan <b>terbaik </b>
           untuk Anda. Dengan tim yang berpengalaman dan terpercaya, kami
-          memastikan setiap layanan yang kami berikan memenuhi <b>standar
-          kebersihan yang tinggi</b>.
+          memastikan setiap layanan yang kami berikan memenuhi{" "}
+          <b>standar kebersihan yang tinggi</b>.
         </p>
 
         <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-lg 2xl:text-2xl mt-4 w-4/5">
           Kami percaya kebersihan adalah kunci kenyamanan dan produktivitas.
-          Oleh karena itu, layanan kami dirancang untuk memberikan <b>hasil yang
-          maksimal secara efisien</b>. Kami berkomitmen untuk membangun hubungan
-          jangka panjang dengan cara mendengarkan kebutuhan Anda dan memenuhinya
-          melalui berbagai layanan kebersihan.
+          Oleh karena itu, layanan kami dirancang untuk memberikan{" "}
+          <b>hasil yang maksimal secara efisien</b>. Kami berkomitmen untuk
+          membangun hubungan jangka panjang dengan cara mendengarkan kebutuhan
+          Anda dan memenuhinya melalui berbagai layanan kebersihan.
         </p>
 
         <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-lg 2xl:text-2xl mt-4 w-4/5">
@@ -341,7 +340,7 @@ function Dashboard() {
                   {service.description}
                 </p>
                 <a
-                  href={`/services/${service.name
+                  href={`/layanan/${service.name
                     .toLowerCase()
                     .replace(/ /g, "-")}`}
                   type="button"
@@ -421,10 +420,19 @@ function Dashboard() {
 
       {/* News Section */}
       <section id="news" className="w-full px-4 md:px-24 md:py-12">
-        <h1 className="font-urbanist text-xl md:text-3xl 2xl:text-5xl font-semibold text-black flex items-center gap-2">
-          <IoNewspaperSharp />
-          Berita & Tips Terbaru dari Izy Clean
-        </h1>
+        <div className="w-full flex justify-between items-center">
+          <h1 className="font-urbanist text-xl md:text-3xl 2xl:text-5xl font-semibold text-black flex items-center gap-2">
+            <IoNewspaperSharp />
+            Berita & Tips Terbaru dari Izy Clean
+          </h1>
+          <Link
+            to="/artikel"
+            className="text-sm md:text-base 2xl:text-xl text-zinc-500 hover:text-zinc-800 hover:underline font-urbanist flex items-center"
+          >
+            Lihat Semua
+            <IoIosArrowRoundForward />
+          </Link>
+        </div>
         <div className="h-0.5 w-full bg-secondary rounded-full" />
         <div className="grid grid-cols-2 md:grid-cols-4 justify-between gap-4 md:gap-7 mt-4 font-urbanist">
           {news.map((item, index) => (
@@ -434,9 +442,9 @@ function Dashboard() {
                 src={item.image.replace("q_80,w_1200", "q_50,w_600")}
                 alt={item.slug.split("-").join(" ")}
               />
-              <h2 className="font-bold text-black text-lg 2xl:text-xl line-clamp-2 hover:underline duration-100 cursor-pointer">
+              <a href={"/artikel/" + item.slug} className="font-bold text-black text-lg 2xl:text-xl line-clamp-2 hover:underline duration-100 cursor-pointer">
                 {item.title}
-              </h2>
+              </a>
               <p className="text-sm 2xl:text-lg text-zinc-800 line-clamp-4 tracking-wide">
                 {item.content}
               </p>

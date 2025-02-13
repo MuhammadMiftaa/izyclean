@@ -1,7 +1,7 @@
 export function timeAgo(dateString: string): string {
   const date = new Date(dateString);
   const now = new Date();
-  const diffMs = now.getTime() - date.getTime(); 
+  const diffMs = now.getTime() - date.getTime();
   const diffMinutes = Math.floor(diffMs / 60000);
 
   if (diffMinutes < 1) return "Baru saja";
@@ -12,4 +12,34 @@ export function timeAgo(dateString: string): string {
 
   const diffDays = Math.floor(diffHours / 24);
   return `${diffDays} hari yang lalu`;
+}
+
+export function formatUploadDate(dateString: string): string {
+  const date = new Date(dateString);
+
+  // Nama bulan dalam bahasa Indonesia
+  const months = [
+    "Januari",
+    "Februari",
+    "Maret",
+    "April",
+    "Mei",
+    "Juni",
+    "Juli",
+    "Agustus",
+    "September",
+    "Oktober",
+    "November",
+    "Desember",
+  ];
+
+  const day = date.getDate();
+  const month = months[date.getMonth()];
+  const year = date.getFullYear();
+
+  // Format jam & menit dengan dua digit
+  const hours = date.getHours().toString().padStart(2, "0");
+  const minutes = date.getMinutes().toString().padStart(2, "0");
+
+  return `Diunggah pada ${day} ${month} ${year} | ${hours}:${minutes} WIB`;
 }

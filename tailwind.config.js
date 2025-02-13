@@ -36,6 +36,9 @@ export default {
       animation: {
         gradient: "gradient 8s linear infinite",
       },
+      aspectRatio: {
+        "4/3": "4 / 3",
+      },
     },
   },
   plugins: [flowbite.plugin()],
