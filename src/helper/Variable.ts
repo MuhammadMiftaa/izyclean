@@ -1,12 +1,22 @@
 import { ServiceType } from "./ServiceType";
 
+// export const menu: { label: string; path: string }[] = [
+//   { label: "Home", path: "/#hero" },
+//   { label: "News", path: "/#news" },
+//   { label: "Services", path: "/#services" },
+//   { label: "About", path: "/#about" },
+//   { label: "Location", path: "/#location" },
+//   { label: "Contact", path: "/#contact" },
+// ];
+
+// Menu dalam bahasa Indonesia
 export const menu: { label: string; path: string }[] = [
-  { label: "Home", path: "/#hero" },
-  { label: "News", path: "/#news" },
-  { label: "Services", path: "/#services" },
-  { label: "About", path: "/#about" },
-  { label: "Location", path: "/#location" },
-  { label: "Contact", path: "/#contact" },
+  { label: "Beranda", path: "/#hero" },
+  { label: "Artikel", path: "/#news" },
+  { label: "Layanan", path: "/#services" },
+  { label: "Tentang", path: "/#about" },
+  { label: "Lokasi", path: "/#location" },
+  { label: "Kontak", path: "/#contact" },
 ];
 
 export const services: ServiceType[] = [
