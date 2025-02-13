@@ -114,7 +114,11 @@ function Dashboard() {
             isMenuOpen ? "right-0" : "-right-64"
           }`}
         >
-          <img className="h-10 absolute left-1/2 -translate-x-1/2 bottom-5" src="/web-logo.png" alt="izy clean logo" />
+          <img
+            className="h-10 absolute left-1/2 -translate-x-1/2 bottom-5"
+            src="/web-logo.png"
+            alt="izy clean logo"
+          />
           <ul className="flex flex-col justify-center items-center text-foreground font-urbanist h-full">
             {menu.map((item, index) => (
               <li key={index} className="w-full text-center">
@@ -210,17 +214,17 @@ function Dashboard() {
           <span className="font-black relative after:content-[''] after:absolute after:-bottom-1 after:2xl:bottom-0 after:h-6 after:md:h-7 after:-left-2 after:-right-6 after:-skew-x-12 after:bg-gradient-to-r after:from-secondary after:to-white after:-z-10">
             Izy Clean
           </span>{" "}
-          hadir sebagai solusi mudah untuk kebutuhan kebersihan Anda. Kami
-          menyediakan layanan kebersihan profesional yang praktis dan terbaik
+          hadir sebagai solusi mudah untuk kebutuhan <b>kebersihan Anda</b>. Kami
+          menyediakan layanan kebersihan <b>profesional yang praktis</b> dan <b>terbaik </b>
           untuk Anda. Dengan tim yang berpengalaman dan terpercaya, kami
-          memastikan setiap layanan yang kami berikan memenuhi standar
-          kebersihan yang tinggi.
+          memastikan setiap layanan yang kami berikan memenuhi <b>standar
+          kebersihan yang tinggi</b>.
         </p>
 
         <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-lg 2xl:text-2xl mt-4 w-4/5">
           Kami percaya kebersihan adalah kunci kenyamanan dan produktivitas.
-          Oleh karena itu, layanan kami dirancang untuk memberikan hasil yang
-          maksimal secara efisien. Kami berkomitmen untuk membangun hubungan
+          Oleh karena itu, layanan kami dirancang untuk memberikan <b>hasil yang
+          maksimal secara efisien</b>. Kami berkomitmen untuk membangun hubungan
           jangka panjang dengan cara mendengarkan kebutuhan Anda dan memenuhinya
           melalui berbagai layanan kebersihan.
         </p>
@@ -305,11 +309,11 @@ function Dashboard() {
                   <h3 className="text-2xl md:text-3xl 2xl:text-4xl font-bold text-black">
                     <GradientText
                       colors={[
-                        "#40ffaa",
-                        "#4079ff",
-                        "#40ffaa",
-                        "#4079ff",
-                        "#40ffaa",
+                        "#6b9b30",
+                        "#628f2c",
+                        "#5a8329",
+                        "#4f7424",
+                        "#465a20",
                       ]}
                       animationSpeed={3}
                       showBorder={false}
@@ -368,7 +372,7 @@ function Dashboard() {
             <h4 className="text-4xl md:text-6xl font-semibold text-black">
               <CountUp
                 from={0}
-                to={75}
+                to={95}
                 separator=","
                 direction="up"
                 duration={1}
@@ -416,7 +420,7 @@ function Dashboard() {
       </section>
 
       {/* News Section */}
-      <section id="news" className="w-full px-4 md:px-24 pt-32 pb-16">
+      <section id="news" className="w-full px-4 md:px-24 md:py-12">
         <h1 className="font-urbanist text-xl md:text-3xl 2xl:text-5xl font-semibold text-black flex items-center gap-2">
           <IoNewspaperSharp />
           Berita & Tips Terbaru dari Izy Clean
@@ -512,7 +516,7 @@ function Dashboard() {
             </div>
           </div>
         </div>
-        <h3 className="text-zinc-400 font-urbanist px-16  text-sm 2xl:text-lg py-6 bg-black font-light text-right">
+        <h3 className="text-zinc-400 font-urbanist px-3 md:px-16 text-sm 2xl:text-lg py-6 bg-black font-light text-center md:text-right">
           &copy; Copyright 2025 <span className="font-bold">Izy Clean</span>.
           All Rights Reserved.
         </h3>

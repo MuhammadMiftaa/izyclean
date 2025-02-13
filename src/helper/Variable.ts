@@ -40,7 +40,7 @@ export const services: ServiceType[] = [
       {
         name: "Pembersihan debu",
         details: [
-          "Pembersihan permukaan benda yang sensitive terhadap air",
+          "Pembersihan permukaan benda yang sensitif terhadap air",
           "Pembersihan furniture",
           "Pembersihan kapet",
           "Pembersihan sawang",
@@ -237,7 +237,7 @@ export const services: ServiceType[] = [
     image:
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733095/izy-clean-assets/jhyfm5b5gdb0gu3diikq.jpg",
     type: "Outdoor",
-    description: "Angkut barang dan transport pindahan. Tidak termasuk packing.",
+    description: "Angkut barang dan transport pindahan. Tidak termasuk pengemasan.",
     detail:
       "Layanan 'Moving Service' kami menyediakan solusi transportasi untuk pindahan barang. Kami memahami bahwa pindahan bisa menjadi urusan yang melelahkan dan merepotkan, dan kami hadir untuk membantu Anda dengan proses pengangkutan barang secara efisien dan aman.",
     tasks: [
