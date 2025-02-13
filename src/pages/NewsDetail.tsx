@@ -12,7 +12,7 @@ export default function NewsDetail() {
   useEffect(() => {
     if (!newsSlug) return;
 
-    fetch(`http://localhost:8000/api/news/${newsSlug}`)
+    fetch(`http://localhost:8000/api/news-by-slug/${newsSlug}`)
       .then((res) => {
         if (!res.ok) throw new Error("Gagal mengambil data");
         return res.json();
@@ -51,7 +51,9 @@ export default function NewsDetail() {
         className="object-cover w-full aspect-video rounded shadow-md shadow-black mt-10"
       />
       <p className="text-gray-500 text-sm 2xl:text-lg mt-5">{formattedDate}</p>
-      <p className="text-black text-lg 2xl:text-2xl mt-5">{news.content}</p>
+      <p className="text-black text-lg 2xl:text-2xl mt-5 whitespace-pre-line">
+        {news.content}
+      </p>
 
       {/* Back Button */}
       <BackButton />

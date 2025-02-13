@@ -43,3 +43,12 @@ export function formatUploadDate(dateString: string): string {
 
   return `Diunggah pada ${day} ${month} ${year} | ${hours}:${minutes} WIB`;
 }
+
+export function toSlug(text: string): string {
+  return text
+    .toLowerCase() // Ubah ke huruf kecil
+    .trim() // Hapus spasi di awal & akhir
+    .replace(/[^\w\s-]/g, "") // Hapus karakter non-alphanumeric kecuali spasi dan tanda hubung
+    .replace(/\s+/g, "-") // Ganti spasi dengan "-"
+    .replace(/-+/g, "-"); // Hindari tanda "-" ganda
+}

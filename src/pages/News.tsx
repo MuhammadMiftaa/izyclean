@@ -26,7 +26,7 @@ export default function News() {
 
   return (
     <div className="w-11/12 md:w-4/6 py-20 md:py-16 mx-auto font-urbanist">
-      <div className="flex w-full justify-between items-center mb-3">
+      <div className="flex w-full flex-col md:flex-row justify-between items-center mb-3">
         <h1 className="text-3xl 2xl:text-4xl text-black">
           Artikel & Berita Terkini
         </h1>
