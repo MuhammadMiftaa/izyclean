@@ -61,22 +61,12 @@ function Dashboard() {
         }`}
       >
         {/* Logo dengan perubahan warna saat scroll */}
-        <h1
-          className={`font-sundylle text-4xl tracking-tight transition-colors duration-300 ${
-            isScrolled ? "text-primary" : "text-secondary"
-          }`}
+        <Link
+          to="/#hero"
+          className={``}
         >
-          <Link
-            to="/#hero"
-            className={`hover:text-secondary duration-200 relative after:content-[''] after:h-24 after:w-20 after:border-t-2 after:duration-300 after:absolute after:rotate-[15deg] after:left-9 after:-top-2 before:content-[''] before:h-24 before:w-20 before:border-t-2 before:duration-300 before:absolute before:rotate-[-15deg] before:-left-4 before:-top-2 ${
-              isScrolled
-                ? "after:border-secondary before:border-secondary"
-                : "after:border-secondary before:border-secondary"
-            }`}
-          >
-            IzyClean
-          </Link>
-        </h1>
+          <img className="h-10 2xl:h-16" src="/web-logo.png" alt="" />
+        </Link>
 
         {/* Desktop Navigation dengan perubahan warna teks */}
         <ul
@@ -87,7 +77,7 @@ function Dashboard() {
           {menu.map((item, index) => (
             <li
               key={index}
-              className="relative duration-100 hover:text-secondary after:absolute after:w-0 hover:after:w-full after:duration-300 after:delay-100 after:right-0 after:h-0.5 after:bottom-0 after:bg-secondary"
+              className="lg:text-base 2xl:text-2xl relative duration-100 hover:text-secondary after:absolute after:w-0 hover:after:w-full after:duration-300 after:delay-100 after:right-0 after:h-0.5 after:bottom-0 after:bg-secondary"
             >
               <a
                 href={item.path}
@@ -152,12 +142,12 @@ function Dashboard() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black from-10% to-black-transparent">
           <div className="flex items-center justify-center w-full h-full flex-col md:gap-2">
-            <h1 className="text-3xl md:text-6xl font-bold font-urbanist text-white flex items-center gap-3">
+            <h1 className="text-3xl md:text-6xl 2xl:text-8xl font-bold font-urbanist text-white flex items-center gap-3">
               Pasti Bersih.
               <PiBroomDuotone aria-hidden="true" className="text-secondary" />
             </h1>
 
-            <div className="text-3xl md:text-6xl font-bold font-urbanist text-white flex items-center gap-3">
+            <div className="text-3xl md:text-6xl 2xl:text-8xl font-bold font-urbanist text-white flex items-center gap-3">
               <HiBuildingOffice2
                 aria-hidden="true"
                 className="text-secondary"
@@ -177,7 +167,7 @@ function Dashboard() {
               />
             </div>
 
-            <h2 className="text-sm md:text-lg font-urbanist text-gray-400 text-center max-w-2xl px-4 mt-3 md:mt-0">
+            <h2 className="text-sm md:text-lg 2xl:text-2xl font-urbanist text-gray-400 text-center max-w-2xl 2xl:max-w-4xl px-4 mt-3 md:mt-0">
               Layanan kebersihan rumah dan kantor profesional di Surabaya.
               Dikerjakan oleh tim ahli, menggunakan peralatan modern, dan ramah
               lingkungan.
@@ -186,7 +176,7 @@ function Dashboard() {
             <div className="flex font-urbanist gap-3 md:text-xl mt-6 font-semibold">
               <a
                 href="#services"
-                className="py-2 px-5 rounded-full bg-secondary text-white flex items-center gap-2 md:gap-4"
+                className="py-2 px-5 2xl:px-7 text-base 2xl:text-3xl rounded-full bg-secondary text-white flex items-center gap-2 md:gap-4"
                 type="button"
               >
                 Lihat Layanan
@@ -194,7 +184,7 @@ function Dashboard() {
               </a>
               <a
                 href="https://wa.me/6282298015357"
-                className="py-2 px-5 rounded-full  bg-gradient-to-br from-green-300 via-green-100 to-white text-black flex items-center gap-2 md:gap-4"
+                className="py-2 px-5 2xl:px-7 text-base 2xl:text-3xl rounded-full  bg-gradient-to-br from-green-300 via-green-100 to-white text-black flex items-center gap-2 md:gap-4"
                 type="button"
               >
                 Hubungi Kami
