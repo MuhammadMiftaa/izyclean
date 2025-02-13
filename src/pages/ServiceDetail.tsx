@@ -9,81 +9,82 @@ import { useNavigate } from "react-router-dom";
 import { services } from "../helper/Variable";
 // import { FaArrowLeft } from "react-icons/fa";
 import { IoIosArrowRoundBack } from "react-icons/io";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function ServiceDetail() {
   const navigate = useNavigate();
   const { serviceSlug } = useParams();
   //   const [isMenuOpen, setIsMenuOpen] = useState(false);
-//   const [loading, setLoading] = useState(false);
+  //   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
   const [service] = useState<ServiceType | undefined>(() => {
     return services.find(
       (service) => service.name.toLowerCase().replace(/ /g, "-") === serviceSlug
     );
   });
-//   const [formData, setFormData] = useState({
-//     service_id: service?.id ?? 0,
-//     name: "",
-//     phone: "",
-//     date: "",
-//     city: "",
-//     address: "",
-//   });
+  //   const [formData, setFormData] = useState({
+  //     service_id: service?.id ?? 0,
+  //     name: "",
+  //     phone: "",
+  //     date: "",
+  //     city: "",
+  //     address: "",
+  //   });
 
-//   const handleChange = (
-//     e: React.ChangeEvent<
-//       HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
-//     >
-//   ) => {
-//     setFormData({ ...formData, [e.target.name]: e.target.value });
-//   };
+  //   const handleChange = (
+  //     e: React.ChangeEvent<
+  //       HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+  //     >
+  //   ) => {
+  //     setFormData({ ...formData, [e.target.name]: e.target.value });
+  //   };
 
-//   // Handle perubahan tanggal khusus untuk Datepicker
-//   const handleDateChange = (date: Date | null) => {
-//     if (date) {
-//       const formattedDate = date.toLocaleDateString("en-GB", {
-//         day: "2-digit",
-//         month: "long",
-//         year: "numeric",
-//       });
-//       setFormData({ ...formData, date: formattedDate });
-//     }
-//   };
+  //   // Handle perubahan tanggal khusus untuk Datepicker
+  //   const handleDateChange = (date: Date | null) => {
+  //     if (date) {
+  //       const formattedDate = date.toLocaleDateString("en-GB", {
+  //         day: "2-digit",
+  //         month: "long",
+  //         year: "numeric",
+  //       });
+  //       setFormData({ ...formData, date: formattedDate });
+  //     }
+  //   };
 
-//   const handleSubmit = async (e: FormEvent) => {
-//     e.preventDefault();
-//     setLoading(true);
-//     setMessage("");
+  //   const handleSubmit = async (e: FormEvent) => {
+  //     e.preventDefault();
+  //     setLoading(true);
+  //     setMessage("");
 
-//     try {
-//       if (formData.date === "") {
-//         setMessage("Tanggal kunjungan tidak boleh hari ini.");
-//         return;
-//       }
-//       const response = await fetch("http://127.0.0.1:8000/api/create-order", {
-//         method: "POST",
-//         headers: {
-//           "Content-Type": "application/json",
-//         },
-//         credentials: "include",
-//         body: JSON.stringify(formData),
-//       });
+  //     try {
+  //       if (formData.date === "") {
+  //         setMessage("Tanggal kunjungan tidak boleh hari ini.");
+  //         return;
+  //       }
+  //       const response = await fetch("http://127.0.0.1:8000/api/create-order", {
+  //         method: "POST",
+  //         headers: {
+  //           "Content-Type": "application/json",
+  //         },
+  //         credentials: "include",
+  //         body: JSON.stringify(formData),
+  //       });
 
-//       const result = await response.json();
-//       if (response.ok) {
-//         setMessage("Pesanan berhasil dibuat!");
-//         navigate("/");
-//       } else {
-//         setMessage(
-//           result.message || "Terjadi kesalahan saat mengirim pesanan."
-//         );
-//       }
-//     } catch (error) {
-//       setMessage("Gagal menghubungi server. | " + error);
-//     } finally {
-//       setLoading(false);
-//     }
-//   };
+  //       const result = await response.json();
+  //       if (response.ok) {
+  //         setMessage("Pesanan berhasil dibuat!");
+  //         navigate("/");
+  //       } else {
+  //         setMessage(
+  //           result.message || "Terjadi kesalahan saat mengirim pesanan."
+  //         );
+  //       }
+  //     } catch (error) {
+  //       setMessage("Gagal menghubungi server. | " + error);
+  //     } finally {
+  //       setLoading(false);
+  //     }
+  //   };
 
   useEffect(() => {
     if (message) {
@@ -108,37 +109,37 @@ export default function ServiceDetail() {
         }}
       >
         {/* Service Detail */}
-        <div className="basis-4/6 p-6  font-urbanist relative border border-black shadow-[0px_0px_5px_rgba(0,0,0,0.3)] shadow-black rounded-xl bg-white/30 backdrop-blur-3xl z-10">
-          <div className="h-56 md:h-[28rem] shadow-lg rounded-xl border border-zinc-700 shadow-black overflow-hidden">
+        <div className="basis-4/6 p-6 2xl:p-8 font-urbanist relative border border-black shadow-[0px_0px_5px_rgba(0,0,0,0.3)] shadow-black rounded-xl bg-white/30 backdrop-blur-3xl z-10">
+          <div className="h-56 md:h-[28rem] 2xl:h-[38rem] shadow-lg rounded-xl border border-zinc-700 shadow-black overflow-hidden">
             <img
               className="object-cover h-full"
               src={service.image}
               alt={service.name}
             />
           </div>
-          <div className=" border border-zinc-700 shadow-md shadow-black mt-5 px-4 py-2 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
-            <h1 className="text-2xl mb-1 font-bold text-black">
+          <div className=" border border-zinc-700 shadow-md shadow-black mt-5 2xl:mt-7 px-4 2xl:px-6 py-2 2xl:py-4 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
+            <h1 className="text-2xl 2xl:text-4xl mb-1 font-bold text-black">
               {service.name}
             </h1>
-            <h2 className="text-lg">{service.description}</h2>
+            <h2 className="text-lg 2xl:text-2xl">{service.description}</h2>
           </div>
           {/* <div className="h-0.5 w-16 mb-2 bg-black" /> */}
-          <p className="text-lg border border-zinc-700 shadow-md shadow-black mt-5 px-4 py-2 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
+          <p className="text-lg 2xl:text-2xl border border-zinc-700 shadow-md shadow-black mt-5 2xl:mt-7 px-4 2xl:px-6 py-2 2xl:py-4 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
             {service.detail}
           </p>
-          <div className="border border-zinc-700 shadow-md shadow-black mt-5 px-4 py-2 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
-            <h3 className="text-lg font-bold">Job Description:</h3>
+          <div className="border border-zinc-700 shadow-md shadow-black mt-5 2xl:mt-7 px-4 2xl:px-6 py-2 2xl:py-4 text-black bg-gradient-to-br from-green-100 via-white to-green-100 rounded-lg">
+            <h3 className="text-lg 2xl:text-2xl font-bold">Job Description:</h3>
             <ul className="">
               {service.tasks.map((job) => (
                 <li key={job.name}>
-                  <h4 className="text-lg font-semibold flex gap-2 items-center">
+                  <h4 className="text-lg 2xl:text-2xl font-semibold flex gap-2 items-center">
                     <span>
                       <GoCheckCircle />
                     </span>
                     {job.name}
                   </h4>
                   {job.details && (
-                    <ul className="ml-8">
+                    <ul className="ml-8 text-base 2xl:text-xl">
                       {job.details.map((desc) => (
                         <li key={desc}>– {desc}</li>
                       ))}
@@ -252,11 +253,19 @@ export default function ServiceDetail() {
 
       {/* Back Button */}
       <button
-        className="p-1 rounded-full text-black aspect-square bg-transparent duration-300 hover:bg-white hover:text-secondary text-4xl fixed top-4 left-4 z-50 cursor-pointer border-2 border-black"
+        className="p-1 rounded-full md:text-zinc-400 aspect-square bg-transparent duration-300 bg-white md:bg-transparent hover:bg-white hover:text-black text-4xl 2xl:text-5xl fixed top-4 left-4 z-50 cursor-pointer border md:border-2 md:border-zinc-400 hover:border-black"
         onClick={() => navigate(-1)}
       >
         <IoIosArrowRoundBack />
       </button>
+
+      {/* Whatsapp Button */}
+      <a
+        href="https://wa.me/6282298015357"
+        className="text-5xl 2xl:text-6xl fixed bottom-7 right-7 z-50 cursor-pointer bg-[#25d366] rounded-full p-3 2xl:p-4 text-white hover:text-black duration-300"
+      >
+        <FaWhatsapp />
+      </a>
 
       {/* Message */}
       <div
