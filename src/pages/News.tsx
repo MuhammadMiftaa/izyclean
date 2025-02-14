@@ -30,7 +30,7 @@ export default function News() {
         <h1 className="text-3xl 2xl:text-4xl text-black">
           Artikel & Berita Terkini
         </h1>
-        <a href="/artikel/unggah-artikel" className="py-1 px-2 rounded-md border-black border shadow-[3px_3px_0px_rgb(0,0,0)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px]">Unggah Artikel</a>
+        {/* <a href="/artikel/unggah-artikel" className="py-1 px-2 rounded-md border-black border shadow-[3px_3px_0px_rgb(0,0,0)] active:shadow-none active:translate-x-[3px] active:translate-y-[3px]">Unggah Artikel</a> */}
       </div>
       <hr />
       <div className="flex flex-col w-full mt-10 gap-5 md:gap-8">

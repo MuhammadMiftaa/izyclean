@@ -427,7 +427,7 @@ function Dashboard() {
           </h1>
           <Link
             to="/artikel"
-            className="text-sm md:text-base 2xl:text-xl text-zinc-500 w-full hover:text-zinc-800 hover:underline font-urbanist flex justify-end py-1 md:py-0 items-center"
+            className="text-sm md:text-base 2xl:text-xl text-zinc-500 w-fit hover:text-zinc-800 hover:underline font-urbanist flex justify-end py-1 md:py-0 items-center"
           >
             Lihat Semua
             <IoIosArrowRoundForward />
