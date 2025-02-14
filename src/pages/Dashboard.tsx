@@ -13,7 +13,13 @@ import { NewsType } from "../helper/NewsType";
 import { IoNewspaperSharp, IoShieldCheckmark } from "react-icons/io5";
 import { MdEngineering } from "react-icons/md";
 import GradientText from "../components/ui/GradientText";
-import { FaCheck, FaInstagram, FaTiktok, FaYoutube } from "react-icons/fa";
+import {
+  FaCheck,
+  FaFacebookF,
+  FaInstagram,
+  FaTiktok,
+  FaYoutube,
+} from "react-icons/fa";
 import CountUp from "../components/ui/CountUp";
 import { timeAgo } from "../helper/Function";
 import { menu, services } from "../helper/Variable";
@@ -61,24 +67,31 @@ function Dashboard() {
       <nav
         aria-label="Main navigation"
         className={`fixed top-0 right-0 left-0 py-5 flex justify-between px-5 md:px-20 items-center z-[999] transition-colors duration-300 ${
-          isScrolled ? "bg-white shadow-md" : "bg-black-transparent"
+          isScrolled ? "bg-white shadow-md" : "bg-transparent"
         }`}
       >
         {/* Logo dengan perubahan warna saat scroll */}
         <a href="/#hero" className={``}>
-          <img className="h-10 2xl:h-16" src="/web-logo.png" alt="" />
+          <img
+            loading="lazy"
+            className={`${
+              isScrolled ? "h-10" : "h-20"
+            } 2xl:h-16 duration-300 ease-in-out`}
+            src="/web-logo.png"
+            alt="izy clean logo"
+          />
         </a>
 
         {/* Desktop Navigation dengan perubahan warna teks */}
         <ul
           className={`hidden md:flex gap-8 items-center font-urbanist transition-colors duration-300 ${
-            isScrolled ? "text-zinc-600" : "text-zinc-400"
+            isScrolled ? "text-black" : "text-white"
           }`}
         >
           {menu.map((item, index) => (
             <li
               key={index}
-              className="lg:text-base 2xl:text-2xl relative duration-100 hover:text-secondary after:absolute after:w-0 hover:after:w-full after:duration-300 after:delay-100 after:right-0 after:h-0.5 after:bottom-0 after:bg-secondary"
+              className="lg:text-lg 2xl:text-2xl relative duration-100 hover:text-secondary after:absolute after:w-0 hover:after:w-full after:duration-300 after:delay-100 after:right-0 after:h-0.5 after:bottom-0 after:bg-secondary"
             >
               <a
                 href={item.path}
@@ -119,6 +132,7 @@ function Dashboard() {
         >
           <a onClick={() => setIsMenuOpen(false)} href="#hero">
             <img
+              loading="lazy"
               className="h-10 absolute left-1/2 -translate-x-1/2 bottom-5"
               src="/web-logo.png"
               alt="izy clean logo"
@@ -143,15 +157,16 @@ function Dashboard() {
       {/* Hero Section */}
       <section id="hero" className="w-full h-screen relative">
         <img
+          loading="lazy"
           className="w-full h-full object-cover object-top"
           src="https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_50,w_1200/v1738563750/izy-clean-assets/byoxijfpufp9uypiitlx.jpg"
           alt="Tim profesional Izy Clean sedang membersihkan ruangan kantor di Surabaya"
           sizes="(max-width: 768px) 100vw, 50vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black from-10% to-black-transparent">
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 from-10% to-black/50">
           <div className="flex items-center justify-center w-full h-full flex-col md:gap-2">
             <h1 className="text-3xl md:text-6xl 2xl:text-8xl font-bold font-urbanist text-white flex items-center gap-3">
-              Pasti Bersih.
+              Pasti Bersih
               <PiBroomDuotone aria-hidden="true" className="text-secondary" />
             </h1>
 
@@ -162,7 +177,7 @@ function Dashboard() {
               />
               <span className="-pt-2">Selalu</span>
               <RotatingText
-                texts={["Cepat.", "Hemat.", "Profesional."]}
+                texts={["Cepat", "Terpercaya", "Profesional"]}
                 mainClassName="px-3 bg-secondary text-white overflow-hidden py-2 justify-center rounded-lg"
                 staggerFrom={"last"}
                 initial={{ y: "100%" }}
@@ -175,8 +190,9 @@ function Dashboard() {
               />
             </div>
 
-            <h2 className="text-sm md:text-lg 2xl:text-2xl font-urbanist text-gray-400 text-center max-w-2xl 2xl:max-w-4xl px-4 mt-3 md:mt-0">
+            <h2 className="text-sm md:text-lg 2xl:text-2xl font-urbanist text-white text-center max-w-2xl 2xl:max-w-4xl px-4 mt-3 md:mt-0">
               Layanan kebersihan rumah dan kantor profesional di Surabaya.
+              <br />
               Dikerjakan oleh tim ahli, menggunakan peralatan modern, dan ramah
               lingkungan.
             </h2>
@@ -206,28 +222,28 @@ function Dashboard() {
       {/* About Section */}
       <section
         id="about"
-        className="font-urbanist flex flex-col items-center pt-24 md:pt-20 2xl:pt-32 pb-10 px-4 md:px-20 mb-16"
+        className="font-urbanist flex flex-col items-center pt-24 md:pt-24 2xl:pt-32 pb-10 px-4 md:px-20 mb-16"
       >
-        <h1 className="uppercase font-black text-secondary text-sm md:text-base 2xl:text-2xl">
+        {/* <h1 className="uppercase font-black text-secondary text-sm md:text-base 2xl:text-2xl">
           Tentang Izy Clean
+        </h1> */}
+        <h1 className="font-bold text-secondary text-3xl md:text-5xl 2xl:text-6xl mt-3 mb-5">
+          Apa itu Izy Clean?
         </h1>
-        <div className="w-20 mt-2 h-0.5 bg-gradient-to-r from-green-400 to-blue-500" />
-        <h2 className="font-bold text-black text-3xl md:text-5xl 2xl:text-6xl mt-3 mb-5">
-          Apa Izy Clean itu?
-        </h2>
-        <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-lg 2xl:text-2xl mt-4 w-4/5">
+        <div className="w-64 mb-10 h-0.5 bg-gradient-to-r from-green-400 to-blue-500" />
+
+        <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-xl 2xl:text-2xl mt-4 w-4/5">
           <span className="font-black relative after:content-[''] after:absolute after:-bottom-1 after:2xl:bottom-0 after:h-6 after:md:h-7 after:-left-2 after:-right-6 after:-skew-x-12 after:bg-gradient-to-r after:from-secondary after:to-white after:-z-10">
             Izy Clean
           </span>{" "}
-          hadir sebagai solusi mudah untuk kebutuhan <b>kebersihan Anda</b>.
-          Kami menyediakan layanan kebersihan <b>profesional yang praktis</b>{" "}
-          dan <b>terbaik </b>
-          untuk Anda. Dengan tim yang berpengalaman dan terpercaya, kami
-          memastikan setiap layanan yang kami berikan memenuhi{" "}
-          <b>standar kebersihan yang tinggi</b>.
+          hadir sebagai solusi mudah untuk kebutuhan <b>kebersihan Anda</b>,
+          dengan menyediakan layanan <b>profesional yang praktis</b> dan{" "}
+          <b>terbaik</b>. Kami memastikan setiap layanan yang kami berikan
+          memenuhi <b>standar kebersihan yang tinggi</b> melalui tim yang
+          berpengalaman.
         </p>
 
-        <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-lg 2xl:text-2xl mt-4 w-4/5">
+        <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-xl 2xl:text-2xl mt-4 w-4/5">
           Kami percaya kebersihan adalah kunci kenyamanan dan produktivitas.
           Oleh karena itu, layanan kami dirancang untuk memberikan{" "}
           <b>hasil yang maksimal secara efisien</b>. Kami berkomitmen untuk
@@ -235,14 +251,14 @@ function Dashboard() {
           Anda dan memenuhinya melalui berbagai layanan kebersihan.
         </p>
 
-        <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-lg 2xl:text-2xl mt-4 w-4/5">
+        <p className="text-zinc-800 text-center tracking-wide md:tracking-normal text-sm md:text-xl 2xl:text-2xl mt-4 w-4/5">
           Percayakan kepada kami untuk menciptakan ruang yang bersih dan nyaman,
           karena Anda dan keluarga layak mendapatkan{" "}
           <span className="block md:inline font-black relative after:content-[''] after:absolute after:md:-bottom-1 after:2xl:bottom-0 after:h-6 after:md:h-7 after:-left-10 after:-right-2 after:-skew-x-12 after:bg-gradient-to-l after:from-secondary after:to-white after:-z-10">
             pelayanan kebersihan terbaik.
           </span>
         </p>
-        <div className="flex flex-col md:flex-row items-center md:items-start px-4 md:px-0 gap-10 mt-20 w-full">
+        {/* <div className="flex flex-col md:flex-row items-center md:items-start px-4 md:px-0 gap-10 mt-20 w-full">
           <div className="basis-1/2 relative h-fit">
             <h3 className="font-bold text-2xl md:text-4xl 2xl:text-6xl text-black relative after:content-[''] after:absolute after:-bottom-1 after:h-9 after:2xl:h-12 after:-left-2 after:w-40 after:-skew-x-12 after:bg-gradient-to-r after:from-secondary after:to-white after:-z-10">
               Visi Izy Clean
@@ -277,7 +293,7 @@ function Dashboard() {
             </ul>
             <div className="absolute -bottom-4 left-0 h-0.5 w-16 bg-zinc-400" />
           </div>
-        </div>
+        </div> */}
       </section>
 
       {/* Service Section */}
@@ -292,7 +308,7 @@ function Dashboard() {
               <MdEngineering className="" />
             </span>
           </h1>
-          <h2 className="basis-1/2 text-zinc-700 text-sm md:text-base 2xl:text-xl tracking-wide mt-3 md:tracking-normal md:mt-0">
+          <h2 className="basis-1/2 text-zinc-700 text-sm md:text-lg 2xl:text-xl tracking-wide mt-3 md:tracking-normal md:mt-0">
             Dari Home Cleaning hingga Office Cleaning – Percayakan Kebersihan
             Hunian, Kos, Apartemen, dan Kantor Anda pada Tenaga Ahli Kami. Hasil
             Steril, Waktu Anda Lebih Produktif!
@@ -306,6 +322,7 @@ function Dashboard() {
                 className="flex flex-col h-full font-urbanist bg-gradient-to-br from-[#74a633]/50 via-[#74a633]/10 to-[#74a633]/50 rounded-xl p-4 md:p-8 relative"
               >
                 <img
+                  loading="lazy"
                   className="rounded-xl w-full aspect-video object-cover"
                   src={service.image.replace("q_80,w_1200", "q_50,w_600")}
                   alt="Tim profesional Izy Clean sedang membersihkan ruangan kantor di Surabaya"
@@ -366,7 +383,7 @@ function Dashboard() {
         <h2 className="text-lg md:text-3xl text-zinc-600 mt-3 md:mt-8">
           Mengapa Memilih Kami?
         </h2>
-        <div className="h-0.5 md:h-1 w-10 mt-2 md:mt-4 bg-secondary" />
+        <div className="h-0.5 md:h-1 w-32 mt-2 md:mt-4  bg-gradient-to-r from-green-400 to-blue-500" />
         <h1 className="text-black text-center text-3xl sm:text-4xl md:text-6xl mt-4 font-light">
           Lebih dari Sekadar Bersih:
         </h1>
@@ -394,7 +411,7 @@ function Dashboard() {
             <h4 className="text-4xl md:text-6xl font-semibold text-black">
               <CountUp
                 from={0}
-                to={500}
+                to={200}
                 separator=","
                 direction="up"
                 duration={1}
@@ -443,11 +460,12 @@ function Dashboard() {
             <IoIosArrowRoundForward />
           </Link>
         </div>
-        <div className="h-0.5 w-full bg-secondary rounded-full" />
+        <div className="h-0.5 w-full  bg-gradient-to-r from-green-400 to-blue-500 rounded-full" />
         <div className="grid grid-cols-2 md:grid-cols-4 justify-between gap-4 md:gap-7 mt-4 font-urbanist">
           {news.map((item, index) => (
             <div key={index} className="grow w-full">
               <img
+                loading="lazy"
                 className="rounded-xl aspect-video object-cover"
                 src={item.image.replace("q_80,w_1200", "q_50,w_600")}
                 alt={item.slug.split("-").join(" ")}
@@ -475,7 +493,12 @@ function Dashboard() {
           <div className="flex flex-col md:flex-row md:py-16 justify-between gap-3">
             <div className="flex flex-col font-urbanist -mt-2 pr-20">
               <div className="flex justify-start items-center mt-4">
-                <img className="h-12" src="/footer-logo.png" alt="" />
+                <img
+                  loading="lazy"
+                  className="h-12"
+                  src="/footer-logo.png"
+                  alt="izy clean logo"
+                />
               </div>
 
               <div className="flex flex-col md:flex-row items-start md:items-center gap-2 text-primary mt-5 text-white text-base 2xl:text-lg">
@@ -494,14 +517,15 @@ function Dashboard() {
                   +62 822-9801-5357
                 </a>
               </button>
-              <h2 className="font-semibold text-white text-base 2xl:text-lg mt-4">
+              {/* <h2 className="font-semibold text-white text-base 2xl:text-lg mt-4">
                 Sosial Media Izy Clean
-              </h2>
-              <div className="flex flex-row gap-2">
+              </h2> */}
+              <div className="flex flex-row mt-8 gap-2">
                 <a
                   href="https://www.instagram.com/izycleansurabaya"
                   className="duration-300 text-lg mt-2 py-3 px-3 rounded-full border border-zinc-300 bg-gradient-to-br from-transparent hover:from-purple-400 via-transparent hover:via-orange-200 to-transparent hover:to-white text-black flex items-center justify-center gap-2 md:gap-4 group"
                   type="button"
+                  target="_blank"
                 >
                   <FaInstagram className="text-white group-hover:text-black duration-300" />
                   <span className="hidden sm:hidden">@izycleansurabaya</span>
@@ -510,14 +534,25 @@ function Dashboard() {
                   href="https://tiktok.com/@izycleansurabaya"
                   className="duration-300 text-lg mt-2 py-3 px-3 rounded-full border border-zinc-300 bg-gradient-to-br from-transparent hover:from-cyan-400 via-transparent hover:via-white to-transparent hover:to-purple-300 text-black flex items-center justify-center gap-2 md:gap-4 group"
                   type="button"
+                  target="_blank"
                 >
                   <FaTiktok className="text-white group-hover:text-black duration-300" />
+                  <span className="hidden sm:hidden">@izycleansurabaya</span>
+                </a>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61573014891186&rdid=0e59omvEyTmpNnmv"
+                  className="duration-300 text-lg mt-2 py-3 px-3 rounded-full border border-zinc-300 bg-gradient-to-br from-transparent hover:from-blue-500 via-transparent hover:via-white to-transparent hover:to-blue-300 text-black flex items-center justify-center gap-2 md:gap-4 group"
+                  type="button"
+                  target="_blank"
+                >
+                  <FaFacebookF className="text-white group-hover:text-black duration-300" />
                   <span className="hidden sm:hidden">@izycleansurabaya</span>
                 </a>
                 <a
                   href="https://www.youtube.com/@izycleansurabaya"
                   className="duration-300 text-lg mt-2 py-3 px-3 rounded-full border border-zinc-300 bg-gradient-to-br from-transparent hover:from-red-300 via-transparent hover:via-white to-transparent hover:to-white text-black flex items-center justify-center gap-2 md:gap-4 group"
                   type="button"
+                  target="_blank"
                 >
                   <FaYoutube className="text-white group-hover:text-black duration-300" />
                   <span className="hidden sm:hidden">@izycleansurabaya</span>
@@ -537,7 +572,7 @@ function Dashboard() {
             </div>
           </div>
         </div>
-        <h3 className="text-zinc-400 font-urbanist px-3 md:px-16 text-sm 2xl:text-lg py-6 bg-black font-light text-center md:text-right">
+        <h3 className="text-zinc-400 font-urbanist px-3 md:px-16 text-sm 2xl:text-lg py-6 bg-black font-light text-center">
           &copy; Copyright 2025 <span className="font-bold">Izy Clean</span>.
           All Rights Reserved.
         </h3>
@@ -574,6 +609,7 @@ function Dashboard() {
       {/* <section id="contact" className="bg-secondary pb-24 px-2">
         <div className="flex bg-white px-12 rounded-2xl w-[95%] 2xl:w-3/4 pt-12 shadow-md shadow-black mx-auto justify-between relative overflow-hidden">
           <img
+          loading="lazy"
             className="w-80 h-auto object-contain"
             src={
               "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_50,w_600/v1738653389/izy-clean-assets/yvumgelm4qchewlyj6z8.png"

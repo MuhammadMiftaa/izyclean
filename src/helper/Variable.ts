@@ -41,7 +41,7 @@ export const services: ServiceType[] = [
         name: "Pembersihan debu",
         details: [
           "Pembersihan permukaan benda yang sensitif terhadap air",
-          "Pembersihan furniture",
+          "Pembersihan perabotan",
           "Pembersihan kapet",
           "Pembersihan sawang",
           "Pembersihan gorden",
@@ -98,9 +98,9 @@ export const services: ServiceType[] = [
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738563750/izy-clean-assets/ji0dvsepjcklus2f8xur.jpg",
     type: "Indoor",
     description:
-      "Pembersihan menyeluruh dan mendalam untuk rumah kosong, renovasi, pindahan masuk atau keluar.",
+      "Pembersihan menyeluruh dan mendalam untuk rumah kosong, renovasi, pindahan rumah atau kantor.",
     detail:
-      "Layanan 'Deep Cleaning' kami menawarkan pembersihan menyeluruh dan mendalam untuk rumah kosong, pasca-renovasi, serta saat pindahan masuk atau keluar. Kami memahami bahwa pembersihan mendalam diperlukan untuk menghilangkan kotoran yang menempel dan menciptakan lingkungan yang bersih dan sehat. Tim profesional kami siap membantu Anda mendapatkan hasil terbaik.",
+      "Layanan 'Deep Cleaning' menawarkan pembersihan menyeluruh dan mendalam untuk rumah kosong, pasca-renovasi, serta saat pindahan rumah atau kantor. Kami memahami bahwa pembersihan mendalam diperlukan untuk menghilangkan kotoran dan bau yang menempel dan menciptakan lingkungan yang bersih dan sehat.",
     tasks: [
       {
         name: "Menyapu",
@@ -115,7 +115,7 @@ export const services: ServiceType[] = [
         details: [],
       },
       {
-        name: "Pembersihan Kamar Tidur",
+        name: "Pembersihan Kamar Tidur / Ruangan Kerja",
         details: [],
       },
       {
@@ -154,9 +154,9 @@ export const services: ServiceType[] = [
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738563750/izy-clean-assets/rzvjr6texxwadc2yrlam.jpg",
     type: "Indoor",
     description:
-      "Solusi all-in-one untuk kebersihan dan perawatan rumah tangga harian.",
+      "Solusi all-in-one untuk kebersihan dan perawatan rumah tangga sehari-hari.",
     detail:
-      "Layanan 'Maid Service' kami dirancang untuk memberikan kemudahan dan kenyamanan dalam menjaga kebersihan rumah, kos, atau apartemen Anda. Kami menawarkan pembersihan menyeluruh yang tidak hanya mencakup kebersihan dasar, tetapi juga layanan tambahan seperti mencuci piring, laundry, dan pembersihan kulkas. Dengan tim profesional yang terlatih, kami memastikan setiap sudut rumah Anda bersih dan rapi.",
+      "Layanan 'Maid Service' dirancang untuk memberikan kemudahan dan kenyamanan dalam menjaga kebersihan rumah, kos, atau apartemen Anda. Dengan pembersihan menyeluruh yang tidak hanya mencakup kebersihan dasar, tetapi juga layanan tambahan seperti mencuci piring, laundry, dan pembersihan kulkas.",
     tasks: [
       {
         name: "Menyapu",
@@ -202,9 +202,9 @@ export const services: ServiceType[] = [
     image:
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733095/izy-clean-assets/serhiiyuep2kvnm7c7t6.jpg",
     type: "Outdoor",
-    description: "Pembersihan taman dan halaman rumah atau kantor.",
+    description: "Perawatan taman dan halaman rumah atau kantor.",
     detail:
-      "Layanan 'Gardening Service' kami menawarkan pembersihan dan perawatan taman serta halaman rumah atau kantor secara menyeluruh. Dengan fokus pada area outdoor, kami berkomitmen untuk menciptakan lingkungan yang hijau dan rapi, meningkatkan estetika serta kenyamanan ruang luar Anda.",
+      "Layanan 'Gardening Service' menawarkan perawatan taman serta halaman rumah atau kantor secara menyeluruh. Dengan fokus pada area outdoor, kami berkomitmen untuk menciptakan lingkungan yang hijau dan rapi, meningkatkan estetika serta kenyamanan ruang luar Anda.",
     tasks: [
       {
         name: "Menyapu Taman",
@@ -223,10 +223,6 @@ export const services: ServiceType[] = [
         details: [],
       },
       {
-        name: "Mengelap Daun",
-        details: [],
-      },
-      {
         name: "Pemberian Pupuk",
         details: [],
       },
@@ -241,10 +237,9 @@ export const services: ServiceType[] = [
     image:
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733095/izy-clean-assets/jhyfm5b5gdb0gu3diikq.jpg",
     type: "Outdoor",
-    description:
-      "Layanan angkut barang dan transport pindahan. Tidak termasuk pengemasan.",
+    description: "Layanan angkut dan antar barang pindahan.",
     detail:
-      "Layanan 'Moving Service' kami menyediakan solusi transportasi untuk pindahan barang. Kami memahami bahwa pindahan bisa menjadi urusan yang melelahkan dan merepotkan, dan kami hadir untuk membantu Anda dengan proses pengangkutan barang secara efisien dan aman.",
+      "Layanan 'Moving Service' menyediakan solusi transportasi untuk pindahan barang. Kami memahami bahwa pindahan bisa menjadi urusan yang melelahkan dan merepotkan, dan kami hadir untuk membantu Anda dengan proses pengangkutan barang secara efisien dan aman.",
     tasks: [
       {
         name: "Armada Pengiriman",
@@ -263,7 +258,7 @@ export const services: ServiceType[] = [
         details: [],
       },
       {
-        name: "Box",
+        name: "Box (Tidak termasuk pengemasan)",
         details: [],
       },
     ],

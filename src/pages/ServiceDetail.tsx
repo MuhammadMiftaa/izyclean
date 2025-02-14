@@ -128,7 +128,7 @@ export default function ServiceDetail() {
             </p>
             <div className="mt-2 2xl:mt-4 py-2 2xl:py-4">
               <h3 className="text-lg 2xl:text-2xl font-bold">
-                Detail pembersihan:
+                Detail layanan:
               </h3>
               <ul className="">
                 {service.tasks.map((job) => (
