@@ -199,7 +199,7 @@ function Dashboard() {
       {/* About Section */}
       <section
         id="about"
-        className="font-urbanist flex flex-col items-center pt-10 md:pt-20 pb-10 px-4 md:px-20 mb-16"
+        className="font-urbanist flex flex-col items-center pt-24 md:pt-20 2xl:pt-32 pb-10 px-4 md:px-20 mb-16"
       >
         <h1 className="uppercase font-black text-secondary text-sm md:text-base 2xl:text-2xl">
           Tentang Izy Clean
@@ -276,7 +276,7 @@ function Dashboard() {
       {/* Service Section */}
       <section
         id="services"
-        className="w-full bg-white px-4 md:px-24 pt-24 pb-12"
+        className="w-full bg-white px-4 md:px-24 pt-24 pb-12 2xl:pt-32"
       >
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center font-urbanist">
           <h1 className="text-2xl sm:text-3xl md:text-5xl 2xl:text-6xl font-semibold basis-1/2 text-black relative">
@@ -354,7 +354,7 @@ function Dashboard() {
       </section>
 
       {/* Why Us Section */}
-      <section className="flex flex-col items-center pt-20 pb-28 font-urbanist">
+      <section className="flex flex-col items-center pt-20 pb-12 font-urbanist">
         <IoShieldCheckmark className="text-4xl sm:text-6xl md:text-9xl text-green-300" />
         <h2 className="text-lg md:text-3xl text-zinc-600 mt-3 md:mt-8">
           Mengapa Memilih Kami?
@@ -419,15 +419,15 @@ function Dashboard() {
       </section>
 
       {/* News Section */}
-      <section id="news" className="w-full px-4 md:px-24 md:py-12">
-        <div className="w-full flex justify-between items-center">
+      <section id="news" className="w-full px-4 py-24 md:px-24 md:py-24 2xl:py-32">
+        <div className="w-full flex flex-col md:flex-row justify-stretch md:justify-between items-center">
           <h1 className="font-urbanist text-xl md:text-3xl 2xl:text-5xl font-semibold text-black flex items-center gap-2">
             <IoNewspaperSharp />
             Berita & Tips Terbaru dari Izy Clean
           </h1>
           <Link
             to="/artikel"
-            className="text-sm md:text-base 2xl:text-xl text-zinc-500 hover:text-zinc-800 hover:underline font-urbanist flex items-center"
+            className="text-sm md:text-base 2xl:text-xl text-zinc-500 w-full hover:text-zinc-800 hover:underline font-urbanist flex justify-end py-1 md:py-0 items-center"
           >
             Lihat Semua
             <IoIosArrowRoundForward />
