@@ -98,9 +98,9 @@ export const services: ServiceType[] = [
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738563750/izy-clean-assets/ji0dvsepjcklus2f8xur.jpg",
     type: "Indoor",
     description:
-      "Pembersihan menyeluruh dan mendalam untuk rumah kosong, renovasi, pindahan masuk / keluar.",
+      "Pembersihan menyeluruh dan mendalam untuk rumah kosong, renovasi, pindahan masuk atau keluar.",
     detail:
-      "Layanan 'Deep Cleaning' kami menawarkan pembersihan menyeluruh dan mendalam untuk rumah kosong, pasca-renovasi, serta saat pindah masuk atau pindah keluar. Kami memahami bahwa pembersihan mendalam diperlukan untuk menghilangkan kotoran yang menempel dan menciptakan lingkungan yang bersih dan sehat. Tim profesional kami siap membantu Anda mendapatkan hasil terbaik.",
+      "Layanan 'Deep Cleaning' kami menawarkan pembersihan menyeluruh dan mendalam untuk rumah kosong, pasca-renovasi, serta saat pindahan masuk atau keluar. Kami memahami bahwa pembersihan mendalam diperlukan untuk menghilangkan kotoran yang menempel dan menciptakan lingkungan yang bersih dan sehat. Tim profesional kami siap membantu Anda mendapatkan hasil terbaik.",
     tasks: [
       {
         name: "Menyapu",
@@ -242,7 +242,7 @@ export const services: ServiceType[] = [
       "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733095/izy-clean-assets/jhyfm5b5gdb0gu3diikq.jpg",
     type: "Outdoor",
     description:
-      "Layanan Angkut barang dan transport pindahan. Tidak termasuk pengemasan.",
+      "Layanan angkut barang dan transport pindahan. Tidak termasuk pengemasan.",
     detail:
       "Layanan 'Moving Service' kami menyediakan solusi transportasi untuk pindahan barang. Kami memahami bahwa pindahan bisa menjadi urusan yang melelahkan dan merepotkan, dan kami hadir untuk membantu Anda dengan proses pengangkutan barang secara efisien dan aman.",
     tasks: [
