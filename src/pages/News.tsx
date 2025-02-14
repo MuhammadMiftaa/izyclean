@@ -40,6 +40,7 @@ export default function News() {
               src={item.image}
               alt={item.title}
               className="object-cover h-24 md:h-36 2xl:h-48 md:aspect-video aspect-4/3 rounded shadow-md shadow-black"
+              loading="lazy"
             />
             <div className="flex flex-col gap-2 -mt-2 md:-mt-1">
               <a

@@ -22,7 +22,7 @@ export const services: ServiceType[] = [
   {
     name: "Home Cleaning",
     image:
-      "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733366/izy-clean-assets/esyppy8q9gqjeb0xmqqp.jpg",
+      "/images/home-cleaning.webp",
     type: "Indoor",
     description:
       "Layanan lengkap kebersihan hunian, dari lantai hingga kamar mandi, untuk rumah, kos, atau apartemen.",
@@ -60,7 +60,7 @@ export const services: ServiceType[] = [
   {
     name: "Office Cleaning",
     image:
-      "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738563750/izy-clean-assets/mhs3m51qisi5pjjraghk.jpg",
+      "/images/office-cleaning.webp",
     type: "Indoor",
     description:
       "Transformasi kantor menjadi ruang kerja bersih dan nyaman dengan layanan kebersihan profesional.",
@@ -95,7 +95,7 @@ export const services: ServiceType[] = [
   {
     name: "Deep Cleaning",
     image:
-      "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738563750/izy-clean-assets/ji0dvsepjcklus2f8xur.jpg",
+      "/images/deep-cleaning.webp",
     type: "Indoor",
     description:
       "Pembersihan menyeluruh dan mendalam untuk rumah kosong, renovasi, pindahan rumah atau kantor.",
@@ -151,7 +151,7 @@ export const services: ServiceType[] = [
   {
     name: "Maid Service",
     image:
-      "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738563750/izy-clean-assets/rzvjr6texxwadc2yrlam.jpg",
+      "/images/maid-service.webp",
     type: "Indoor",
     description:
       "Solusi all-in-one untuk kebersihan dan perawatan rumah tangga sehari-hari.",
@@ -200,7 +200,7 @@ export const services: ServiceType[] = [
   {
     name: "Gardening Service",
     image:
-      "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733095/izy-clean-assets/serhiiyuep2kvnm7c7t6.jpg",
+      "/images/gardening-service.webp",
     type: "Outdoor",
     description: "Perawatan taman dan halaman rumah atau kantor.",
     detail:
@@ -235,7 +235,7 @@ export const services: ServiceType[] = [
   {
     name: "Moving Service",
     image:
-      "https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_80,w_1200/v1738733095/izy-clean-assets/jhyfm5b5gdb0gu3diikq.jpg",
+      "/images/moving-service.webp",
     type: "Outdoor",
     description: "Layanan angkut dan antar barang pindahan.",
     detail:

@@ -159,7 +159,7 @@ function Dashboard() {
         <img
           loading="lazy"
           className="w-full h-full object-cover object-top"
-          src="https://res.cloudinary.com/dblibr1t2/image/upload/f_webp,q_50,w_1200/v1738563750/izy-clean-assets/byoxijfpufp9uypiitlx.jpg"
+          src="/images/hero.webp"
           alt="Tim profesional Izy Clean sedang membersihkan ruangan kantor di Surabaya"
           sizes="(max-width: 768px) 100vw, 50vw"
         />
@@ -324,7 +324,7 @@ function Dashboard() {
                 <img
                   loading="lazy"
                   className="rounded-xl w-full aspect-video object-cover"
-                  src={service.image.replace("q_80,w_1200", "q_50,w_600")}
+                  src={service.image}
                   alt="Tim profesional Izy Clean sedang membersihkan ruangan kantor di Surabaya"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />

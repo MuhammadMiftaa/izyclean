@@ -113,6 +113,7 @@ export default function ServiceDetail() {
               className="object-cover h-full w-full"
               src={service.image}
               alt={service.name}
+              loading="lazy"
             />
           </div>
           <div className="">

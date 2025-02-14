@@ -49,6 +49,7 @@ export default function NewsDetail() {
         src={news.image}
         alt={news.title}
         className="object-cover w-full aspect-video rounded shadow-md shadow-black mt-10"
+        loading="lazy"
       />
       <p className="text-gray-500 text-sm 2xl:text-lg mt-5">{formattedDate}</p>
       <p className="text-black text-lg 2xl:text-2xl mt-5 whitespace-pre-line">
