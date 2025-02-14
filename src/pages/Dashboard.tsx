@@ -1,7 +1,12 @@
 import { useEffect, useState } from "react";
 import { GiVacuumCleaner } from "react-icons/gi";
 import { HiBuildingOffice2 } from "react-icons/hi2";
-import { IoIosArrowRoundForward, IoIosMenu, IoLogoWhatsapp, IoMdClose } from "react-icons/io";
+import {
+  IoIosArrowRoundForward,
+  IoIosMenu,
+  IoLogoWhatsapp,
+  IoMdClose,
+} from "react-icons/io";
 import { PiBroomDuotone } from "react-icons/pi";
 import RotatingText from "../components/ui/RotatingText";
 import { NewsType } from "../helper/NewsType";
@@ -60,9 +65,9 @@ function Dashboard() {
         }`}
       >
         {/* Logo dengan perubahan warna saat scroll */}
-        <Link to="/#hero" className={``}>
+        <a href="/#hero" className={``}>
           <img className="h-10 2xl:h-16" src="/web-logo.png" alt="" />
-        </Link>
+        </a>
 
         {/* Desktop Navigation dengan perubahan warna teks */}
         <ul
@@ -112,11 +117,13 @@ function Dashboard() {
             isMenuOpen ? "right-0" : "-right-64"
           }`}
         >
-          <img
-            className="h-10 absolute left-1/2 -translate-x-1/2 bottom-5"
-            src="/web-logo.png"
-            alt="izy clean logo"
-          />
+          <a onClick={() => setIsMenuOpen(false)} href="#hero">
+            <img
+              className="h-10 absolute left-1/2 -translate-x-1/2 bottom-5"
+              src="/web-logo.png"
+              alt="izy clean logo"
+            />
+          </a>
           <ul className="flex flex-col justify-center items-center text-foreground font-urbanist h-full">
             {menu.map((item, index) => (
               <li key={index} className="w-full text-center">
@@ -419,7 +426,10 @@ function Dashboard() {
       </section>
 
       {/* News Section */}
-      <section id="news" className="w-full px-4 py-24 md:px-24 md:py-24 2xl:py-32">
+      <section
+        id="news"
+        className="w-full px-4 py-24 md:px-24 md:py-24 2xl:py-32"
+      >
         <div className="w-full flex flex-col md:flex-row justify-stretch md:justify-between items-center">
           <h1 className="font-urbanist text-xl md:text-3xl 2xl:text-5xl font-semibold text-black flex items-center gap-2">
             <IoNewspaperSharp />
@@ -442,7 +452,10 @@ function Dashboard() {
                 src={item.image.replace("q_80,w_1200", "q_50,w_600")}
                 alt={item.slug.split("-").join(" ")}
               />
-              <a href={"/artikel/" + item.slug} className="font-bold text-black text-lg 2xl:text-xl line-clamp-2 hover:underline duration-100 cursor-pointer">
+              <a
+                href={"/artikel/" + item.slug}
+                className="font-bold text-black text-lg 2xl:text-xl line-clamp-2 hover:underline duration-100 cursor-pointer"
+              >
                 {item.title}
               </a>
               <p className="text-sm 2xl:text-lg text-zinc-800 line-clamp-4 tracking-wide">
