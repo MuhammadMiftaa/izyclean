@@ -2,8 +2,8 @@ export function timeAgo(dateString: string): string {
   const date = new Date(dateString);
   const now = new Date();
   const diffMs = now.getTime() - date.getTime();
-  const diffMinutes = Math.floor(diffMs / 60000);
 
+  const diffMinutes = Math.floor(diffMs / 60000);
   if (diffMinutes < 1) return "Baru saja";
   if (diffMinutes < 60) return `${diffMinutes} menit yang lalu`;
 
@@ -11,7 +11,13 @@ export function timeAgo(dateString: string): string {
   if (diffHours < 24) return `${diffHours} jam yang lalu`;
 
   const diffDays = Math.floor(diffHours / 24);
-  return `${diffDays} hari yang lalu`;
+  if (diffDays < 30) return `${diffDays} hari yang lalu`;
+
+  const diffMonths = Math.floor(diffDays / 30);
+  if (diffMonths < 12) return `${diffMonths} bulan yang lalu`;
+
+  const diffYears = Math.floor(diffMonths / 12);
+  return `${diffYears} tahun yang lalu`;
 }
 
 export function formatUploadDate(dateString: string): string {
