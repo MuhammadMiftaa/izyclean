@@ -12,7 +12,7 @@ export default function NewsDetail() {
   useEffect(() => {
     if (!newsSlug) return;
 
-    fetch(`http://localhost:8000/api/news-by-slug/${newsSlug}`)
+    fetch(`https://be-izyclean.primatrans.id/api/news-by-slug/${newsSlug}`)
       .then((res) => {
         if (!res.ok) throw new Error("Gagal mengambil data");
         return res.json();

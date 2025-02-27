@@ -7,7 +7,7 @@ export default function News() {
 
   const [news, setNews] = useState<NewsType[]>([]);
   useEffect(() => {
-    fetch("http://localhost:8000/api/news")
+    fetch("https://be-izyclean.primatrans.id/api/news")
       .then((res) => res.json())
       .then((data) => setNews(data.data));
   }, []);

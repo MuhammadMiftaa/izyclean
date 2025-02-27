@@ -44,7 +44,7 @@ function Dashboard() {
 
   const [news, setNews] = useState<NewsType[]>([]);
   useEffect(() => {
-    fetch("http://localhost:8000/api/news/4")
+    fetch("https://be-izyclean.primatrans.id/api/news/4")
       .then((res) => res.json())
       .then((data) => setNews(data.data));
   }, []);
