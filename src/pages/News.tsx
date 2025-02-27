@@ -4,7 +4,6 @@ import { timeAgo } from "../helper/Function";
 import BackButton from "../components/ui/BackButton";
 
 export default function News() {
-
   const [news, setNews] = useState<NewsType[]>([]);
   useEffect(() => {
     fetch("https://be-izyclean.primatrans.id/api/news")
@@ -37,7 +36,7 @@ export default function News() {
         {news.map((item, index) => (
           <div key={index} className="flex flex-row w-full gap-3 md:gap-5">
             <img
-              src={item.image}
+              src={`https://be-izyclean.primatrans.id/storage/${item.image}`}
               alt={item.title}
               className="object-cover h-24 md:h-36 2xl:h-48 md:aspect-video aspect-4/3 rounded shadow-md shadow-black"
               loading="lazy"

@@ -467,7 +467,7 @@ function Dashboard() {
               <img
                 loading="lazy"
                 className="rounded-xl aspect-video object-cover"
-                src={item.image.replace("q_80,w_1200", "q_50,w_600")}
+                src={`https://be-izyclean.primatrans.id/storage/${item.image}`}
                 alt={item.slug.split("-").join(" ")}
               />
               <a

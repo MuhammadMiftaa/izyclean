@@ -46,7 +46,7 @@ export default function NewsDetail() {
       </h1>
       <hr />
       <img
-        src={news.image}
+        src={`https://be-izyclean.primatrans.id/storage/${news.image}`}
         alt={news.title}
         className="object-cover w-full aspect-video rounded shadow-md shadow-black mt-10"
         loading="lazy"
