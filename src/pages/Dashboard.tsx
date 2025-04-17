@@ -32,14 +32,14 @@ function Dashboard() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const show = window.scrollY > window.innerHeight - 20;
-      setIsScrolled(show);
+      if (window.scrollY > 0) {
+        setIsScrolled(true);
+      } else {
+        setIsScrolled(false);
+      }
     };
-
-    document.addEventListener("scroll", handleScroll);
-    return () => {
-      document.removeEventListener("scroll", handleScroll);
-    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const [news, setNews] = useState<NewsType[]>([]);
@@ -75,8 +75,8 @@ function Dashboard() {
           <img
             loading="lazy"
             className={`${
-              isScrolled ? "h-10" : "h-20"
-            } 2xl:h-16 duration-300 ease-in-out`}
+              isScrolled ? "h-10 2xl:h-16" : "h-20 2xl:h-28"
+            } duration-300 ease-in-out`}
             src="/web-logo.png"
             alt="izy clean logo"
           />
