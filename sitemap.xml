@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://izyclean.id/</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Layanan utama -->
+  <url>
+    <loc>https://izyclean.id/layanan/home-cleaning</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/layanan/office-cleaning</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/layanan/deep-cleaning</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/layanan/maid-service</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/layanan/gardening-service</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/layanan/moving-service</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- List Artikel -->
+  <url>
+    <loc>https://izyclean.id/artikel</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Artikel individual -->
+  <url>
+    <loc>https://izyclean.id/artikel/pilih-jenis-cleaning-service-di-izy-clean-sesuai-kebutuhan-anda</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/apakah-ada-jasa-cleaning-service-murah-dan-terjangkau-di-surabaya-dan-sekitarnya</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/definisi-cleaning-service-pembahasan-dan-mengapa-cleaning-service-dibutuhkan</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/perbedaan-home-cleaning-service-dan-kantor-cleaning-service-mana-yang-lebih-anda-butuhkan</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/pentingnya-membersihkan-karpet-kantor-untuk-kesehatan-dan-profesionalisme</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/manfaat-disinfeksi-kantor-cegah-penyakit-dan-tingkatkan-kesehatan-karyawan</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/kenapa-restoran-dan-kafe-harus-menggunakan-jasa-cleaning-service</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://izyclean.id/artikel/jaga-kebersihan-kantor-di-musim-hujan-untuk-kesehatan-dan-kenyamanan-karyawan</loc>
+    <lastmod>2025-02-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

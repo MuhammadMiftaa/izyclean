@@ -467,7 +467,9 @@ function Dashboard() {
               <img
                 loading="lazy"
                 className="rounded-xl aspect-video object-cover"
-                src={`https://be-izyclean.primatrans.id/storage/${item.image}`}
+                src={`https://res.cloudinary.com/dblibr1t2/image/upload/q_auto,f_auto,w_800/v1745898252/izy-clean-assets/news/${
+                  item.image.split("news/")[1]
+                }.jpg`}
                 alt={item.slug.split("-").join(" ")}
               />
               <a
@@ -476,9 +478,10 @@ function Dashboard() {
               >
                 {item.title}
               </a>
-              <p className="text-sm 2xl:text-lg text-zinc-800 line-clamp-4 tracking-wide">
-                {item.content}
-              </p>
+              <div
+                dangerouslySetInnerHTML={{ __html: item.content || "" }}
+                className="text-sm 2xl:text-lg text-zinc-800 line-clamp-4 tracking-wide"
+              />
               <h3 className="mt-3 text-xs 2xl:text-base text-right text-zinc-700 font-light">
                 {timeAgoList[index] || "Memuat..."}
               </h3>

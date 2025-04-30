@@ -36,7 +36,9 @@ export default function News() {
         {news.map((item, index) => (
           <div key={index} className="flex flex-row w-full gap-3 md:gap-5">
             <img
-              src={`https://be-izyclean.primatrans.id/storage/${item.image}`}
+              src={`https://res.cloudinary.com/dblibr1t2/image/upload/q_auto,f_auto,w_800/v1745898252/izy-clean-assets/news/${
+                item.image.split("news/")[1]
+              }.jpg`}
               alt={item.title}
               className="object-cover h-24 md:h-36 2xl:h-48 md:aspect-video aspect-4/3 rounded shadow-md shadow-black"
               loading="lazy"
@@ -48,9 +50,10 @@ export default function News() {
               >
                 {item.title}
               </a>
-              <p className="absolute -top-96 md:static text-gray-700 2xl:text-lg line-clamp-3 2xl:line-clamp-4">
-                {item.content}
-              </p>
+              <div
+                dangerouslySetInnerHTML={{ __html: item.content || "" }}
+                className="absolute -top-96 md:static text-gray-700 2xl:text-lg line-clamp-3 2xl:line-clamp-4"
+              />
               <p className="text-gray-500 text-sm 2xl:text-base -mt-1 md:mt-auto">
                 {timeAgoList[index] || "Memuat..."}
               </p>
